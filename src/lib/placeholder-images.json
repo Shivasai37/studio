@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile-pic",
+      "description": "A professional headshot of a person smiling.",
+      "imageUrl": "https://picsum.photos/seed/100/400/400",
+      "imageHint": "professional headshot"
+    },
+    {
+      "id": "project-1",
+      "description": "Screenshot of a web application dashboard.",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "web dashboard"
+    },
+    {
+      "id": "project-2",
+      "description": "A mobile application interface.",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-3",
+      "description": "Data visualization on a screen.",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "data visualization"
+    },
+    {
+      "id": "blog-1",
+      "description": "A person writing in a notebook.",
+      "imageUrl": "https://picsum.photos/seed/201/600/400",
+      "imageHint": "writing notebook"
+    },
+    {
+      "id": "blog-2",
+      "description": "Close-up of code on a computer screen.",
+      "imageUrl": "https://picsum.photos/seed/202/600/400",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "blog-3",
+      "description": "A group of people collaborating around a table.",
+      "imageUrl": "https://picsum.photos/seed/203/600/400",
+      "imageHint": "team collaboration"
+    }
+  ]
 }
