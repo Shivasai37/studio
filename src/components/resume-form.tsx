@@ -66,11 +66,11 @@ export function ResumeForm({ onSubmit, isPending }: ResumeFormProps) {
   const form = useForm<ResumeFormValues>({
     resolver: zodResolver(formatResumeInputSchema),
     defaultValues: {
-      name: "Alex Doe",
-      email: "alex.doe@example.com",
+      name: "Shivasai",
+      email: "shivasai@example.com",
       phone: "123-456-7890",
-      linkedin: "https://www.linkedin.com/in/alex-doe",
-      github: "https://github.com/alex-doe",
+      linkedin: "https://www.linkedin.com/in/shivasai",
+      github: "https://github.com/shivasai",
       objective: "A passionate fresher developer seeking to apply my skills in a challenging environment.",
       experiences: [
         { title: "Software Engineer Intern", company: "Tech Corp", location: "San Francisco, CA", startDate: "June 2023", endDate: "August 2023", description: "- Developed new user-facing features\n- Built reusable components and front-end libraries for future use" }
